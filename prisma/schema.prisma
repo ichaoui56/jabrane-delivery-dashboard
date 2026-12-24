@@ -9,13 +9,15 @@ datasource db {
 
 // City Model
 model City {
-  id         Int      @id @default(autoincrement())
-  name       String   @unique
-  code       String   @unique
-  isActive   Boolean  @default(true)
-  orderCount Int      @default(0)
-  createdAt  DateTime @default(now())
-  updatedAt  DateTime @updatedAt
+  id           Int      @id @default(autoincrement())
+  name         String   @unique
+  code         String   @unique
+  price        String   @default("35 DH")
+  deliveryTime String   @default("24-72h")
+  isActive     Boolean  @default(true)
+  orderCount   Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
 
   // Relations
   orders      Order[]
